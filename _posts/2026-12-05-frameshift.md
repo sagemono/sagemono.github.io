@@ -486,7 +486,7 @@ So from 4.55 up, reading the advance in 4.93 is reading it in all twenty-two, at
 
 ## What this does not get you
 
-It is gone when you reboot. Nothing is written to storage and nothing survives a power cycle. That is deliberate, not by design, because RAM is... non-volatile. 
+It is gone when you reboot. Nothing is written to storage and nothing survives a power cycle. That is deliberate, not by design, because RAM is... volatile. 
 
 It needs kernel code execution before it can start, because hypercalls have to come from somewhere. That means HEN. On CFW there is no reason to run this at all: a CFW console is running a patched lv1 that already answers 182 and 183, so the thing this costs you a third of your launches to install is already there. This is not a way into a stock console, it is a way out of the kernel on the one setup that does not already have one.
 
