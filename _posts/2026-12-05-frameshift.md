@@ -492,7 +492,7 @@ It needs kernel code execution before it can start, because hypercalls have to c
 
 It does not replace a modchip. BadWDSD works close to every time and installs qCFW. This works about two thirds of the time on retail and leaves nothing behind. If you want a permanently modified console, learn to solder. It's a good life skill to have.
  
-It does not break the isolated SPU chain by itself. It gets you to the door of the thing that holds the console's root secrets, and the door is still shut.
+It does not break the isolated SPU chain by itself (on minver consoles from 3.60-3.65 at least, stay tuned). It gets you to the door of the thing that holds the console's root secrets, and the door is still shut.
 
 And it is a write primitive with collateral. Misses take consoles down. That belongs in the release notes as much as it belongs here, and anyone who repacks this should carry it forward.
 
