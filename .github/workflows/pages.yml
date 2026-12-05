@@ -16,11 +16,21 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      BUNDLE_GEMFILE: Gemfile.preview
     steps:
       - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
       - uses: actions/configure-pages@v5
-      - uses: actions/jekyll-build-pages@v1
+      - run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
       - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
   deploy:
     needs: build
     runs-on: ubuntu-latest

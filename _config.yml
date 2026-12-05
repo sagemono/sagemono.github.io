@@ -1,8 +1,9 @@
 title: sagemono
-description: hi
-url: https://sagemono.github.io
+description: sage's homepage
+url: https://sage.derg.lol
 baseurl: ""
 github_username: sagemono
+og_image: /assets/img/og_default.png
 
 permalink: /:year/:title/
 
@@ -10,9 +11,6 @@ markdown: kramdown
 kramdown:
   input: GFM
   syntax_highlighter: rouge
-
-plugins:
-  - jekyll-feed
 
 exclude:
   - Gemfile

@@ -1,0 +1,28 @@
+# The bundle this site is built with, locally and in CI.
+# .github/workflows/pages.yml sets BUNDLE_GEMFILE to this file, because the
+# site needs its own _plugins (the ppcasm and spuasm lexers and the disasm
+# tag) and actions/jekyll-build-pages runs in safe mode, which ignores them.
+#
+# It is still named .preview for now; Gemfile is the dead github-pages bundle.
+#
+# Why this file exists: the github-pages gem pins Jekyll 3.9 -> Liquid 4.0.3,
+# which calls String#tainted?. Ruby 3.2 removed it, so that bundle cannot run
+# on Ruby 3.4 at all. Jekyll 4 can.
+#
+# This site uses kramdown+GFM and rouge, plus its own _plugins, and no Sass.
+#
+#   BUNDLE_GEMFILE=Gemfile.preview bundle install
+#   BUNDLE_GEMFILE=Gemfile.preview bundle exec jekyll serve --drafts
+#
+# Renaming this to Gemfile and deleting the old one would be tidier.
+
+source "https://rubygems.org"
+
+gem "jekyll", ">= 4.3"
+gem "webrick"
+
+# Dropped from Ruby 3.4's default gems.
+gem "csv"
+gem "base64"
+gem "logger"
+gem "bigdecimal"

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 232" width="1000" height="232" role="img" aria-labelledby="t d">
+<title id="t">The window</title><desc id="d">A bar showing how much room is left in the region lv1 is currently cutting objects from, measured in allocations, from zero to the thirty-nine a fresh sixteen kilobyte region holds. The first twenty-four are the winning region: the region runs out, and the heap takes a fresh one, while the attacker's freed blocks are still available. Past twenty-four, ordinary allocations have eaten those blocks before the draw happens.</desc>
+<defs><linearGradient id="well_fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0px" stop-color="#000000" stop-opacity="0.784"/><stop offset="6px" stop-color="#060608" stop-opacity="0.620"/><stop offset="100%" stop-color="#060608" stop-opacity="0.620"/></linearGradient></defs>
+<rect x="0" y="0" width="1000" height="232" rx="8" fill="url(#well_fill)" stroke="#00000099" stroke-width="1"/>
+<text x="80" y="54" font-family="sans-serif" font-size="19" fill="#B4B7BD" text-anchor="start">room left in the region when the run starts, in allocations</text>
+<rect x="80" y="92" width="517" height="76" rx="4" fill="#A9C7FF1F" stroke="#A9C7FF" stroke-width="1"/>
+<text x="338.5" y="137.0" font-family="sans-serif" font-size="17" fill="#A9C7FF" text-anchor="middle">draw, holes still open</text>
+<rect x="597" y="92" width="323" height="76" rx="4" fill="#E06A6A2E" stroke="#E06A6A" stroke-width="1"/>
+<text x="758.5" y="137.0" font-family="sans-serif" font-size="17" fill="#E06A6A" text-anchor="middle">holes eaten first</text>
+<line x1="80" y1="182" x2="920" y2="182" stroke="#5C5F66" stroke-width="1"/>
+<line x1="80" y1="177" x2="80" y2="187" stroke="#8C8F96" stroke-width="1"/>
+<text x="80" y="210" font-family="monospace" font-size="15" fill="#8C8F96" text-anchor="middle">0</text>
+<line x1="597" y1="177" x2="597" y2="187" stroke="#8C8F96" stroke-width="1"/>
+<text x="597" y="210" font-family="monospace" font-size="15" fill="#8C8F96" text-anchor="middle">24</text>
+<line x1="920" y1="177" x2="920" y2="187" stroke="#8C8F96" stroke-width="1"/>
+<text x="920" y="210" font-family="monospace" font-size="15" fill="#8C8F96" text-anchor="middle">39</text>
+</svg>

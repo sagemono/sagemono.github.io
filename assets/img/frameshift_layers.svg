@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 326" width="1000" height="326" role="img" aria-labelledby="t d">
+<title id="t">What lv1 kept</title><desc id="d">Three stacked bands. The top band is lv2, holding the whole device stack: network, USB, HID, audio, file system, storage, ATA, ethernet, RSX and AV. It is labelled as everything HEN already gives you. The middle band is lv1, marked not yours, and holds only three things: the south bridge driver, the low level RSX driver and syscon communication. The bottom band is the silicon those three drive: the south bridge, the RSX and the syscon.</desc>
+<defs><linearGradient id="well_fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0px" stop-color="#000000" stop-opacity="0.784"/><stop offset="6px" stop-color="#060608" stop-opacity="0.620"/><stop offset="100%" stop-color="#060608" stop-opacity="0.620"/></linearGradient></defs>
+<rect x="0" y="0" width="1000" height="326" rx="8" fill="url(#well_fill)" stroke="#00000099" stroke-width="1"/>
+<text x="944" y="44" font-family="sans-serif" font-size="15" fill="#8C8F96" text-anchor="end">everything HEN already gives you</text>
+<text x="100" y="86" font-family="sans-serif" font-size="19" fill="#B4B7BD" text-anchor="end">lv2</text>
+<rect x="118.0" y="60" width="155.6" height="42" rx="4" fill="#FFFFFF08" stroke="#5C5F66" stroke-width="1"/>
+<text x="195.8" y="86.0" font-family="sans-serif" font-size="15" fill="#B4B7BD" text-anchor="middle">network</text>
+<rect x="285.6" y="60" width="155.6" height="42" rx="4" fill="#FFFFFF08" stroke="#5C5F66" stroke-width="1"/>
+<text x="363.40000000000003" y="86.0" font-family="sans-serif" font-size="15" fill="#B4B7BD" text-anchor="middle">USB</text>
+<rect x="453.2" y="60" width="155.6" height="42" rx="4" fill="#FFFFFF08" stroke="#5C5F66" stroke-width="1"/>
+<text x="531.0" y="86.0" font-family="sans-serif" font-size="15" fill="#B4B7BD" text-anchor="middle">HID</text>
+<rect x="620.8" y="60" width="155.6" height="42" rx="4" fill="#FFFFFF08" stroke="#5C5F66" stroke-width="1"/>
+<text x="698.5999999999999" y="86.0" font-family="sans-serif" font-size="15" fill="#B4B7BD" text-anchor="middle">audio</text>
+<rect x="788.4" y="60" width="155.6" height="42" rx="4" fill="#FFFFFF08" stroke="#5C5F66" stroke-width="1"/>
+<text x="866.1999999999999" y="86.0" font-family="sans-serif" font-size="15" fill="#B4B7BD" text-anchor="middle">file system</text>
+<rect x="118.0" y="110" width="155.6" height="42" rx="4" fill="#FFFFFF08" stroke="#5C5F66" stroke-width="1"/>
+<text x="195.8" y="136.0" font-family="sans-serif" font-size="15" fill="#B4B7BD" text-anchor="middle">storage</text>
+<rect x="285.6" y="110" width="155.6" height="42" rx="4" fill="#FFFFFF08" stroke="#5C5F66" stroke-width="1"/>
+<text x="363.40000000000003" y="136.0" font-family="sans-serif" font-size="15" fill="#B4B7BD" text-anchor="middle">ATA/ATAPI</text>
+<rect x="453.2" y="110" width="155.6" height="42" rx="4" fill="#FFFFFF08" stroke="#5C5F66" stroke-width="1"/>
+<text x="531.0" y="136.0" font-family="sans-serif" font-size="15" fill="#B4B7BD" text-anchor="middle">ethernet</text>
+<rect x="620.8" y="110" width="155.6" height="42" rx="4" fill="#FFFFFF08" stroke="#5C5F66" stroke-width="1"/>
+<text x="698.5999999999999" y="136.0" font-family="sans-serif" font-size="15" fill="#B4B7BD" text-anchor="middle">RSX</text>
+<rect x="788.4" y="110" width="155.6" height="42" rx="4" fill="#FFFFFF08" stroke="#5C5F66" stroke-width="1"/>
+<text x="866.1999999999999" y="136.0" font-family="sans-serif" font-size="15" fill="#B4B7BD" text-anchor="middle">AV</text>
+<text x="100" y="204" font-family="sans-serif" font-size="19" fill="#E06A6A" text-anchor="end">lv1</text>
+<text x="944" y="174" font-family="sans-serif" font-size="15" fill="#E06A6A" text-anchor="end">not yours</text>
+<rect x="118.0" y="182" width="264.6666666666667" height="48" rx="4" fill="#E06A6A2E" stroke="#E06A6A" stroke-width="1"/>
+<text x="250.33333333333334" y="211.0" font-family="sans-serif" font-size="17" fill="#E06A6A" text-anchor="middle">SB driver</text>
+<rect x="398.6666666666667" y="182" width="264.6666666666667" height="48" rx="4" fill="#E06A6A2E" stroke="#E06A6A" stroke-width="1"/>
+<text x="531.0" y="211.0" font-family="sans-serif" font-size="17" fill="#E06A6A" text-anchor="middle">RSX, low level</text>
+<rect x="679.3333333333334" y="182" width="264.6666666666667" height="48" rx="4" fill="#E06A6A2E" stroke="#E06A6A" stroke-width="1"/>
+<text x="811.6666666666667" y="211.0" font-family="sans-serif" font-size="17" fill="#E06A6A" text-anchor="middle">syscon</text>
+<text x="100" y="282" font-family="sans-serif" font-size="19" fill="#8C8F96" text-anchor="end">silicon</text>
+<rect x="118.0" y="262" width="264.6666666666667" height="40" rx="4" fill="#FFFFFF05" stroke="#5C5F66" stroke-width="1"/>
+<text x="250.33333333333334" y="287.0" font-family="sans-serif" font-size="15" fill="#8C8F96" text-anchor="middle">SB</text>
+<rect x="398.6666666666667" y="262" width="264.6666666666667" height="40" rx="4" fill="#FFFFFF05" stroke="#5C5F66" stroke-width="1"/>
+<text x="531.0" y="287.0" font-family="sans-serif" font-size="15" fill="#8C8F96" text-anchor="middle">RSX</text>
+<rect x="679.3333333333334" y="262" width="264.6666666666667" height="40" rx="4" fill="#FFFFFF05" stroke="#5C5F66" stroke-width="1"/>
+<text x="811.6666666666667" y="287.0" font-family="sans-serif" font-size="15" fill="#8C8F96" text-anchor="middle">syscon</text>
+</svg>

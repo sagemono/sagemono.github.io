@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-labelledby="t d">
+<title id="t">What the groom has to produce</title><desc id="d">Two sixteen kilobyte blocks drawn side by side, lower address on the left. The left block is the highest one the attacker holds, and it holds the tracer's buffer. The right block is the one lv1's heap takes when it next grows, and carves its first object out of. A dashed line shows the record walk crossing the boundary between them and ending twenty bytes into the right block, on the low half of that object's vtable pointer.</desc>
+<defs><linearGradient id="well_fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0px" stop-color="#000000" stop-opacity="0.784"/><stop offset="6px" stop-color="#060608" stop-opacity="0.620"/><stop offset="100%" stop-color="#060608" stop-opacity="0.620"/></linearGradient></defs>
+<rect x="0" y="0" width="1000" height="300" rx="8" fill="url(#well_fill)" stroke="#00000099" stroke-width="1"/>
+<text x="80" y="54" font-family="sans-serif" font-size="19" fill="#B4B7BD" text-anchor="start">the top block I hold</text>
+<text x="920" y="54" font-family="sans-serif" font-size="19" fill="#B4B7BD" text-anchor="end">the block the heap takes next</text>
+<text x="920" y="78" font-family="sans-serif" font-size="15" fill="#E06A6A" text-anchor="end">lv1 carves its first object here</text>
+<rect x="80" y="108" width="420" height="104" rx="4" fill="#A9C7FF1F" stroke="#A9C7FF" stroke-width="1"/>
+<text x="290.0" y="186" font-family="sans-serif" font-size="17" fill="#E8E8EA" text-anchor="middle">tracer buffer</text>
+<rect x="500" y="108" width="420" height="104" rx="4" fill="#E06A6A2E" stroke="#E06A6A" stroke-width="1"/>
+<text x="754.0" y="186" font-family="sans-serif" font-size="17" fill="#E8E8EA" text-anchor="middle">lv1's new region</text>
+<rect x="504" y="112" width="80" height="96" rx="3" fill="#A9C7FF2E" stroke="#A9C7FF" stroke-width="1"/>
+<text x="544.0" y="186" font-family="monospace" font-size="15" fill="#A9C7FF" text-anchor="middle">+0x14</text>
+<line x1="500" y1="90" x2="500" y2="222" stroke="#FFFFFF" stroke-width="2"/>
+<line x1="273.20000000000005" y1="144" x2="570" y2="144" stroke="#A9C7FF" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M582 144 L569 137 L569 151 Z" fill="#A9C7FF"/>
+<text x="273.20000000000005" y="130" font-family="monospace" font-size="15" fill="#A9C7FF" text-anchor="start">record k</text>
+<line x1="82" y1="244" x2="498" y2="244" stroke="#5C5F66" stroke-width="1"/>
+<line x1="82" y1="240" x2="82" y2="248" stroke="#8C8F96" stroke-width="1"/>
+<line x1="498" y1="240" x2="498" y2="248" stroke="#8C8F96" stroke-width="1"/>
+<text x="290.0" y="268" font-family="monospace" font-size="15" fill="#8C8F96" text-anchor="middle">16 KB</text>
+<line x1="502" y1="244" x2="918" y2="244" stroke="#5C5F66" stroke-width="1"/>
+<line x1="502" y1="240" x2="502" y2="248" stroke="#8C8F96" stroke-width="1"/>
+<line x1="918" y1="240" x2="918" y2="248" stroke="#8C8F96" stroke-width="1"/>
+<text x="710.0" y="268" font-family="monospace" font-size="15" fill="#8C8F96" text-anchor="middle">16 KB</text>
+</svg>

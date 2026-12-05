@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 236" width="1000" height="236" role="img" aria-labelledby="t d">
+<title id="t">The straddle</title><desc id="d">A row of 40-byte trace records tiling memory. A page boundary falls inside one record rather than between two, so that record's head is written in the caller's own page and its tail in the page above it, which the caller does not own.</desc>
+<defs><linearGradient id="well_fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0px" stop-color="#000000" stop-opacity="0.784"/><stop offset="6px" stop-color="#060608" stop-opacity="0.620"/><stop offset="100%" stop-color="#060608" stop-opacity="0.620"/></linearGradient></defs>
+<rect x="0" y="0" width="1000" height="236" rx="8" fill="url(#well_fill)" stroke="#00000099" stroke-width="1"/>
+<clipPath id="panel_clip"><rect x="0" y="0" width="1000" height="236" rx="8"/></clipPath>
+<g clip-path="url(#panel_clip)"><rect x="620" y="0" width="380" height="236" fill="#E06A6A" opacity="0.07"/></g>
+<line x1="620" y1="0" x2="620" y2="192" stroke="#FFFFFF" stroke-width="2"/>
+<text x="80" y="38" font-family="sans-serif" font-size="19" fill="#B4B7BD" text-anchor="start">the page lv1 translated for you</text>
+<text x="920" y="38" font-family="sans-serif" font-size="19" fill="#B4B7BD" text-anchor="end">the page above it</text>
+<text x="920" y="60" font-family="sans-serif" font-size="15" fill="#E06A6A" text-anchor="end">not yours, never checked</text>
+<rect x="83" y="108" width="114" height="76" rx="4" fill="#00000000" stroke="#5C5F66" stroke-width="1"/>
+<rect x="203" y="108" width="114" height="76" rx="4" fill="#00000000" stroke="#5C5F66" stroke-width="1"/>
+<rect x="323" y="108" width="114" height="76" rx="4" fill="#00000000" stroke="#5C5F66" stroke-width="1"/>
+<rect x="443" y="108" width="114" height="76" rx="4" fill="#00000000" stroke="#5C5F66" stroke-width="1"/>
+<rect x="683" y="108" width="114" height="76" rx="4" fill="#00000000" stroke="#5C5F66" stroke-width="1"/>
+<rect x="803" y="108" width="114" height="76" rx="4" fill="#00000000" stroke="#5C5F66" stroke-width="1"/>
+<rect x="563" y="101" width="57" height="90" rx="4" fill="#A9C7FF1F" stroke="#A9C7FF" stroke-width="1"/>
+<rect x="620" y="101" width="57" height="90" rx="4" fill="#E06A6A2E" stroke="#E06A6A" stroke-width="1"/>
+<text x="590.0" y="153.0" font-family="monospace" font-size="17" fill="#A9C7FF" text-anchor="middle">head</text>
+<text x="650.0" y="153.0" font-family="monospace" font-size="17" fill="#E06A6A" text-anchor="middle">tail</text>
+<text x="606" y="92" font-family="sans-serif" font-size="16" fill="#E8E8EA" text-anchor="end">record k</text>
+<line x1="83" y1="200" x2="197" y2="200" stroke="#8C8F96" stroke-width="1"/>
+<line x1="83" y1="196" x2="83" y2="204" stroke="#8C8F96" stroke-width="1"/>
+<line x1="197" y1="196" x2="197" y2="204" stroke="#8C8F96" stroke-width="1"/>
+<text x="140.0" y="222" font-family="monospace" font-size="15" fill="#8C8F96" text-anchor="middle">40 bytes</text>
+<text x="620" y="222" font-family="sans-serif" font-size="16" fill="#E8E8EA" text-anchor="middle">page boundary</text>
+</svg>
