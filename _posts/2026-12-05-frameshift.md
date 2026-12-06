@@ -508,13 +508,4 @@ For more 1337 hax.
 
 ## Tunes
 
-- [Renard - Sweet Moonlight](https://www.youtube.com/watch?v=Niw5kBT3rAU)
-- [Venetian Snares - Vache](https://www.youtube.com/watch?v=lmxHCYbjnUo)
-- [Renard - Go to the Party](https://www.youtube.com/watch?v=XWv9CqOLaA0)
-- [Aphex Twin - Mt Saint Michel + Saint Michaels Mount](https://www.youtube.com/watch?v=6kN4zRfnHm8)
-- [Ruby My Dear - Windowz8](https://www.youtube.com/watch?v=Pz7qeRTxeNg)
-- [AFX - Boxenergy4remix1](https://www.youtube.com/watch?v=Tgj-LRaJRBI)
-- [steinvord - Iyff Acid](https://www.youtube.com/watch?v=7TVbVAZjBSo)
-- [Jackal Queenston - The Zone](https://www.youtube.com/watch?v=VuC4X6ncBR8)
-
-I would link more, but I am not trying to make this a playlist :^) 
+- [Venetian Snares - Traditional Synthesizer Music (10th Anniversary Edition)](https://venetiansnares.bandcamp.com/album/traditional-synthesizer-music-10th-anniversary-edition)
