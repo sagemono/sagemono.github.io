@@ -508,7 +508,7 @@ For more 1337 hax.
 
 ## Tips (optional...)
 
-If you appreciate what I do, I have a tip jar if you wish to support me: https://ko-fi.com/sagemono
+If you appreciate what I do, I have a tip jar over at [Ko-fi](https://ko-fi.com/sagemono) if you wish to support me.
 
 ## Tunes
 
