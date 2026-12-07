@@ -506,6 +506,10 @@ Run it on a console with HEN installed. It reports through the syscon buzzer, be
 
 For more 1337 hax.
 
+## Tips (optional...)
+
+If you appreciate what I do, I have a tip jar if you wish to support me: https://ko-fi.com/sagemono
+
 ## Tunes
 
 - [Venetian Snares - Traditional Synthesizer Music (10th Anniversary Edition)](https://venetiansnares.bandcamp.com/album/traditional-synthesizer-music-10th-anniversary-edition)
