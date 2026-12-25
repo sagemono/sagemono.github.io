@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" role="img" aria-labelledby="t d">
+<title id="t">Where the decrypt lands</title><desc id="d">The 2 KB header buffer drawn as six lines of sixteen bytes, with byte offsets down the left. On the first line, the twelve bytes of magic, version and type, then the four bytes of the metadata offset, which is the one field the caller chooses. The next four lines, bytes 0x10 through 0x4F, are marked as the sixty-four bytes the first decrypt rewrites in place, and the first two fields inside them are the header's own header_len and data_len. The line at 0x50 is where the second pass begins.</desc>
+<defs><linearGradient id="well_fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0px" stop-color="#000000" stop-opacity="0.784"/><stop offset="6px" stop-color="#060608" stop-opacity="0.620"/><stop offset="100%" stop-color="#060608" stop-opacity="0.620"/></linearGradient></defs>
+<rect x="0" y="0" width="1000" height="430" rx="8" fill="url(#well_fill)" stroke="#00000099" stroke-width="1"/>
+<text x="150" y="50" font-family="sans-serif" font-size="19" fill="#B4B7BD" text-anchor="start">g_part_area, 16 bytes to the line</text>
+<text x="850" y="50" font-family="sans-serif" font-size="15" fill="#8C8F96" text-anchor="end">0x800 long</text>
+<text x="134" y="124.0" font-family="monospace" font-size="15" fill="#8C8F96" text-anchor="end">0x00</text>
+<text x="134" y="178.0" font-family="monospace" font-size="15" fill="#8C8F96" text-anchor="end">0x10</text>
+<text x="134" y="232.0" font-family="monospace" font-size="15" fill="#8C8F96" text-anchor="end">0x20</text>
+<text x="134" y="286.0" font-family="monospace" font-size="15" fill="#8C8F96" text-anchor="end">0x30</text>
+<text x="134" y="340.0" font-family="monospace" font-size="15" fill="#8C8F96" text-anchor="end">0x40</text>
+<text x="134" y="394.0" font-family="monospace" font-size="15" fill="#8C8F96" text-anchor="end">0x50</text>
+<rect x="150.0" y="96" width="525.0" height="44" rx="4" fill="#00000000" stroke="#5C5F66" stroke-width="1"/>
+<text x="412.5" y="124.0" font-family="monospace" font-size="17" fill="#E8E8EA" text-anchor="middle">magic, version, type</text>
+<rect x="675.0" y="96" width="175.0" height="44" rx="4" fill="#A9C7FF1F" stroke="#A9C7FF" stroke-width="1"/>
+<text x="762.5" y="124.0" font-family="monospace" font-size="17" fill="#E8E8EA" text-anchor="middle">metadata_offset</text>
+<text x="850" y="76" font-family="sans-serif" font-size="15" fill="#E06A6A" text-anchor="end">rewritten in place</text>
+<rect x="150.0" y="150" width="350.0" height="44" rx="4" fill="#E06A6A2E" stroke="#E06A6A" stroke-width="1"/>
+<text x="325.0" y="178.0" font-family="monospace" font-size="17" fill="#E8E8EA" text-anchor="middle">header_len</text>
+<rect x="500.0" y="150" width="350.0" height="44" rx="4" fill="#E06A6A2E" stroke="#E06A6A" stroke-width="1"/>
+<text x="675.0" y="178.0" font-family="monospace" font-size="17" fill="#E8E8EA" text-anchor="middle">data_len</text>
+<rect x="150.0" y="204" width="700.0" height="44" rx="4" fill="#E06A6A2E" stroke="#E06A6A" stroke-width="1"/>
+<text x="500.0" y="232.0" font-family="monospace" font-size="17" fill="#E8E8EA" text-anchor="middle"></text>
+<rect x="150.0" y="258" width="700.0" height="44" rx="4" fill="#E06A6A2E" stroke="#E06A6A" stroke-width="1"/>
+<text x="500.0" y="286.0" font-family="monospace" font-size="17" fill="#E8E8EA" text-anchor="middle"></text>
+<rect x="150.0" y="312" width="700.0" height="44" rx="4" fill="#E06A6A2E" stroke="#E06A6A" stroke-width="1"/>
+<text x="500.0" y="340.0" font-family="monospace" font-size="17" fill="#E8E8EA" text-anchor="middle"></text>
+<rect x="150.0" y="366" width="700.0" height="44" rx="4" fill="#00000000" stroke="#5C5F66" stroke-width="1"/>
+<text x="500.0" y="394.0" font-family="monospace" font-size="17" fill="#E8E8EA" text-anchor="middle">the second pass starts here</text>
+<text x="866" y="178.0" font-family="sans-serif" font-size="15" fill="#B4B7BD" text-anchor="start">key, length</text>
+<text x="866" y="286.0" font-family="sans-serif" font-size="15" fill="#B4B7BD" text-anchor="start">IV</text>
+</svg>

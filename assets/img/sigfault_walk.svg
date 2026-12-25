@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" width="1000" height="330" role="img" aria-labelledby="t d">
+<title id="t">The walk changes its own keys first</title><desc id="d">The AES-CTR pass drawn as a bar from block zero, at A plus 0x50, to its end, with the last two hundred blocks marked. Those blocks are drawn again underneath, expanded: the expanded round keys the pass is itself using sit at blocks 11,720 to 11,730, and the stored return address it is aimed at sits at block 11,765, forty-five blocks further on. The pass therefore overwrites its own key schedule before it generates the keystream that lands on the return address.</desc>
+<defs><linearGradient id="well_fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0px" stop-color="#000000" stop-opacity="0.784"/><stop offset="6px" stop-color="#060608" stop-opacity="0.620"/><stop offset="100%" stop-color="#060608" stop-opacity="0.620"/></linearGradient></defs>
+<rect x="0" y="0" width="1000" height="330" rx="8" fill="url(#well_fill)" stroke="#00000099" stroke-width="1"/>
+<text x="80" y="50" font-family="sans-serif" font-size="19" fill="#B4B7BD" text-anchor="start">the pass, one block to the left of the next</text>
+<rect x="80" y="92" width="840" height="54" rx="4" fill="#FFFFFF08" stroke="#5C5F66" stroke-width="1"/>
+<rect x="905.8823529411765" y="86" width="14.117647058823529" height="66" rx="4" fill="#E06A6A2E" stroke="#E06A6A" stroke-width="1"/>
+<text x="96" y="125.0" font-family="monospace" font-size="17" fill="#8C8F96" text-anchor="start">block 0, at A+0x50</text>
+<text x="889.8823529411765" y="76" font-family="sans-serif" font-size="16" fill="#E8E8EA" text-anchor="end">the last 200</text>
+<text x="920" y="182" font-family="sans-serif" font-size="16" fill="#B4B7BD" text-anchor="end">those 200, expanded</text>
+<rect x="80" y="216" width="840" height="54" rx="4" fill="#FFFFFF08" stroke="#5C5F66" stroke-width="1"/>
+<rect x="164.0" y="216" width="42.0" height="54" rx="4" fill="#A9C7FF1F" stroke="#A9C7FF" stroke-width="1"/>
+<rect x="353.0" y="216" width="4.199999999999989" height="54" rx="4" fill="#E06A6A2E" stroke="#E06A6A" stroke-width="1"/>
+<text x="185.0" y="202" font-family="sans-serif" font-size="16" fill="#A9C7FF" text-anchor="middle">its own round keys</text>
+<text x="373.0" y="202" font-family="sans-serif" font-size="16" fill="#E06A6A" text-anchor="start">the return slot</text>
+<text x="172.0" y="294" font-family="monospace" font-size="15" fill="#8C8F96" text-anchor="middle">11,720</text>
+<text x="361.0" y="294" font-family="monospace" font-size="15" fill="#8C8F96" text-anchor="middle">11,765</text>
+<text x="904" y="249.0" font-family="sans-serif" font-size="15" fill="#8C8F96" text-anchor="end">on to the end</text>
+<line x1="206.0" y1="243.0" x2="347.0" y2="243.0" stroke="#B4B7BD" stroke-width="2"/>
+<text x="279.5" y="231.0" font-family="sans-serif" font-size="15" fill="#B4B7BD" text-anchor="middle">45 blocks later</text>
+</svg>
