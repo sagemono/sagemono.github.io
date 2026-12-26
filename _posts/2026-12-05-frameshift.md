@@ -18,7 +18,7 @@ lv1 has a built-in profiler. You tell it where to write its results, and after t
 
 Why does the hypervisor expose a profiler to anyone who asks? How do you get from "writes somewhere it shouldn't" to "writes four bytes I choose, at an address I choose"? And why does it fail a third of the time?
 
-[GitHub](https://github.com/sagemono/Frameshift)
+[GitHub](https://github.com/sagemono/Frameshift)  
 [Disclosure](https://www.psdevwiki.com/ps3/Vulnerabilities#LV1_PPE_periodic_tracer_writes_across_page_boundaries)
 
 ## The machine underneath
